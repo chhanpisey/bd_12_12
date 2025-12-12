@@ -1,0 +1,27 @@
+@media screen and (orientation: portrait) {
+  .video-wrapper {
+    width: 100vh;      /* swap width/height */
+    height: 100vw;
+    transform: rotate(90deg);
+    transform-origin: center center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    overflow: hidden;
+    translate: -50% -50%;
+  }
+
+  .video {
+    width: 100vh;
+    height: 100vw;
+    object-fit: cover;
+  }
+}
+
+@media screen and (orientation: landscape) {
+  .video-wrapper,
+  .video {
+    width: 100vw;
+    height: 100vh;
+  }
+}
